@@ -1,13 +1,12 @@
 {
+  "security_key": "arjun@#9900",
   "app_status": "active",
   "kill_switch": false,
   "kill_title": "App Temporarily Unavailable",
-  "kill_message": "ALO Player 8K is currently under maintenance or disabled by the developer (Arjun Pradhan). Please check back later.",
+  "kill_message": "ALO Player 8K is currently disabled by the developer (Arjun Pradhan). Please check back later.",
   "latest_version": "1.0.0",
-  "min_required_version": "1.0.0",
   "force_update": false,
   "update_title": "New Update Available! 🚀",
-  "update_message": "We have improved 8K playback speed and fixed minor bugs. Update now for the best experience!",
-  "update_url": "https://github.com",
-  "announcement": ""
+  "update_message": "A new version of ALO Player 8K is ready with enhanced 8K performance and new features. Update now!",
+  "update_url": "https://github.com"
 }
